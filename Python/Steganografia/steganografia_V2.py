@@ -3,6 +3,7 @@ import sys
 sys.stdout.reconfigure(encoding='utf-8')
 AdresZdjęcia = input('Podaj adres zdjęcia do szyfrowania: ')
 AdresNowegoZdjęcia = input('Podaj adres zdjęcia po szyfrowaniu:')
+
 TekstDoSzyfrowania = input('Podaj tekst do szyfrowania: ')
 
 secret = exifHeader.hide(AdresZdjęcia, 

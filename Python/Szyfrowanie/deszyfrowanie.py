@@ -35,4 +35,4 @@ def walking_by_dirs(dir, password):
 password = input("Podaj haslo: ")
 dir = input('Podaj adres foldera: ')
 walking_by_dirs(dir, password)
-# "C:/Users/Deny/Desktop/Denys Kotsiuba/MyProjekt/Python/testy"
+# "C:/Users/Deny/Desktop/testy"
